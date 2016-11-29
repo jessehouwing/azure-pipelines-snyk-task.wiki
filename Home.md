@@ -1,4 +1,4 @@
-### ![Icon](https://github.com/jessehouwing/vsts-snyk-task/blob/master/extension/images/extension-icon-small.png) Introduction
+## Introduction
 
 The VSTS Snyk task provides a simple and quick way to analyze your projects for vulnerable npm and ruby dependencies, patch/upgrade them and register your projects with snyk.io for authomatic notifications of new vulnerabilities that are detected after your code ships.
 
