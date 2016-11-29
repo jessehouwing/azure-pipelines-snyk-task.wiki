@@ -8,7 +8,7 @@ Getting started is quite simple. First make sure you've setup Snyk for your VSTS
 
 Now both your account and your project are ready to use Snyk.
 
-## Setup CI
+## Setup CI/CD
 Open your CI build and click **Add Task**, select the **Snyk** task from the Utility category. Drag the task to the correct spot in your workflow, this should be **after** you've restored your dependencies (e.g. after calling `npm install`).
 
 Set:
