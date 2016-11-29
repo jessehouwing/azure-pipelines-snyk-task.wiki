@@ -21,7 +21,7 @@ The snyk task can be configured to run Test, Protect and Monitor as part of your
 * **Additional Arguments** - Pass any additional arguments when calling snyk (e.g. `--debug`).
 * **Snyk location**
  * **Built-in** - Use the version that's packaged with the extension.
-  * **Upgrade Snyk** - Will try to update the built-in snyk version to the latest version.
+  + **Upgrade Snyk** - Will try to update the built-in snyk version to the latest version.
  * **System** - Use the that's available in the systems path environment variable.
  * **Path** - Use the exact path provided as part of the task configuration.
-  * **Path to Snyk** - Provide the full path to where `snyk.cmd` (win) or `snyk` (mac/linux) is located.
+  + **Path to Snyk** - Provide the full path to where `snyk.cmd` (win) or `snyk` (mac/linux) is located.
