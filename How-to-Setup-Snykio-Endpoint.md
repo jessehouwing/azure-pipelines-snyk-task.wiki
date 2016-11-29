@@ -2,7 +2,7 @@ When you want to use the Protect and Monitor features of Snyk, you need to provi
 
 # 1. Find your API token.
 
-Navigate to your profile on (snyk.io)[https://snyk.io/account], your API Token is shown there.
+Navigate to your profile on [snyk.io](https://snyk.io/account), your API Token is shown there.
 
 # 2. Setup your Snyk.io endpoint
 
