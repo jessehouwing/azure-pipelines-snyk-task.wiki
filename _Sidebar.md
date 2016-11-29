@@ -5,7 +5,7 @@
  * How-to's
   * [Setup Snyk.io Endpoint](https://github.com/jessehouwing/vsts-snyk-task/wiki/How-to-Setup-Snykio-Endpoint)
   * [Install on TFS 2015](https://github.com/jessehouwing/vsts-snyk-task/wiki/Install-on-TFS-2015)
- * Supported operations
-  * [Test](https://github.com/jessehouwing/vsts-snyk-task/wiki/Test)
-  * [Protect](https://github.com/jessehouwing/vsts-snyk-task/wiki/Test)
-  * [Monitor](https://github.com/jessehouwing/vsts-snyk-task/wiki/Test)
+ * [Operations](https://github.com/jessehouwing/vsts-snyk-task/wiki/Operations)
+  * Protect
+  * Test
+  * Monitor
