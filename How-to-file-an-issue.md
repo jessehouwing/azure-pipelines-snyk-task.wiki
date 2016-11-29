@@ -5,6 +5,7 @@ When the extension doesn't do what you want it to do and you need my help, it ma
   * Editing any task parameter and save the build definition.
   * Uninstall/install the extension for in your account settings.
  * Turn on debug logging on the Build Definition by adding/setting the `System.Debug` variable of the build definition to `true`.
+ * Optionally add `--debug` to the additional command line options on the Snyk task.
  * Run the build again and copy the full logs for the step.
  * Attach these logs to your report.
 
